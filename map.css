@@ -125,6 +125,9 @@ section>p,.story p,.columns{color:var(--muted);font-size:18px;line-height:1.55;t
 .oprow a:hover strong{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:940px){.ops svg{display:none}.ops{padding:15px}.oprow{display:flex;flex-direction:column;border-left:1px dashed #478375;gap:16px}.oprow a{text-align:left;position:relative;padding:0 0 0 15px}.oprow a:before{content:'';position:absolute;left:0;top:12px;width:12px;border-top:1px dashed #478375}.oprow strong{justify-content:flex-start;font-size:15px}.oprow img{width:19px;height:19px}}
 
+.skill p{display:grid;grid-template-columns:21% 1fr;gap:2%;margin-top:12px}.skill p strong{color:var(--ink);font-weight:700}
+@media(max-width:850px){.skill p{grid-template-columns:1fr;gap:2px;margin-top:16px}}
+
 /* Sample tables on the search demand page. */
 .sheet{overflow-x:auto;background:var(--surface);border:1px solid var(--rule)}
 .sheet table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.35;color:var(--ink);font-variant-numeric:tabular-nums}
